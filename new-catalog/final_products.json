@@ -1,0 +1,497 @@
+[
+  {
+    "line": "7 32gb 77k",
+    "model": "iPhone 7",
+    "storage": "32GB",
+    "variant": "",
+    "base_price": 77000.0,
+    "final_price": 87000.0,
+    "note": ""
+  },
+  {
+    "line": "7 128gb 86k",
+    "model": "iPhone 7",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 86000.0,
+    "final_price": 96000.0,
+    "note": ""
+  },
+  {
+    "line": "Se 64g 140k",
+    "model": "iPhone SE",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 140000.0,
+    "final_price": 150000.0,
+    "note": ""
+  },
+  {
+    "line": "8 64gb 105k",
+    "model": "iPhone 8",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 105000.0,
+    "final_price": 115000.0,
+    "note": ""
+  },
+  {
+    "line": "X 256gb 165k",
+    "model": "iPhone X",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 165000.0,
+    "final_price": 175000.0,
+    "note": ""
+  },
+  {
+    "line": "Xs 64gb 165k",
+    "model": "iPhone XS",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 165000.0,
+    "final_price": 175000.0,
+    "note": ""
+  },
+  {
+    "line": "Xr 64gb 185k",
+    "model": "iPhone XR",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 185000.0,
+    "final_price": 195000.0,
+    "note": ""
+  },
+  {
+    "line": "Xr 128gb 216k",
+    "model": "iPhone XR",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 216000.0,
+    "final_price": 226000.0,
+    "note": ""
+  },
+  {
+    "line": "Xr 256gb 225k",
+    "model": "iPhone XR",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 225000.0,
+    "final_price": 235000.0,
+    "note": ""
+  },
+  {
+    "line": "Xsmax 64gb 225k",
+    "model": "iPhone XS Max",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 225000.0,
+    "final_price": 235000.0,
+    "note": ""
+  },
+  {
+    "line": "Xsmax 256gb 255k",
+    "model": "iPhone XS Max",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 255000.0,
+    "final_price": 265000.0,
+    "note": ""
+  },
+  {
+    "line": "11 64gb 222k",
+    "model": "iPhone 11",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 222000.0,
+    "final_price": 232000.0,
+    "note": ""
+  },
+  {
+    "line": "11 128gb 265k",
+    "model": "iPhone 11",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 265000.0,
+    "final_price": 275000.0,
+    "note": ""
+  },
+  {
+    "line": "11pro 64gb 280k",
+    "model": "iPhone 11 Pro",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 280000.0,
+    "final_price": 290000.0,
+    "note": ""
+  },
+  {
+    "line": "11pro 256gb 310k",
+    "model": "iPhone 11 Pro",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 310000.0,
+    "final_price": 320000.0,
+    "note": ""
+  },
+  {
+    "line": "11promax 64gb 300k",
+    "model": "iPhone 11 Pro Max",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 300000.0,
+    "final_price": 310000.0,
+    "note": ""
+  },
+  {
+    "line": "11promax 256gb 335k",
+    "model": "iPhone 11 Pro Max",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 335000.0,
+    "final_price": 345000.0,
+    "note": ""
+  },
+  {
+    "line": "12 64gb 260k",
+    "model": "iPhone 12",
+    "storage": "64GB",
+    "variant": "",
+    "base_price": 260000.0,
+    "final_price": 270000.0,
+    "note": ""
+  },
+  {
+    "line": "12 128gb 295k",
+    "model": "iPhone 12",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 295000.0,
+    "final_price": 305000.0,
+    "note": ""
+  },
+  {
+    "line": "12pro 128gb 365k",
+    "model": "iPhone 12 Pro",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 365000.0,
+    "final_price": 375000.0,
+    "note": ""
+  },
+  {
+    "line": "12pro 256gb 385k",
+    "model": "iPhone 12 Pro",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 385000.0,
+    "final_price": 395000.0,
+    "note": ""
+  },
+  {
+    "line": "12pro 512gb 400k",
+    "model": "iPhone 12 Pro",
+    "storage": "512GB",
+    "variant": "",
+    "base_price": 400000.0,
+    "final_price": 410000.0,
+    "note": ""
+  },
+  {
+    "line": "12promax 128gb 440k",
+    "model": "iPhone 12 Pro Max",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 440000.0,
+    "final_price": 450000.0,
+    "note": ""
+  },
+  {
+    "line": "12promax 512gb 490k",
+    "model": "iPhone 12 Pro Max",
+    "storage": "512GB",
+    "variant": "",
+    "base_price": 490000.0,
+    "final_price": 500000.0,
+    "note": ""
+  },
+  {
+    "line": "13 128gb 365k",
+    "model": "iPhone 13",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 365000.0,
+    "final_price": 375000.0,
+    "note": ""
+  },
+  {
+    "line": "13 256gb 390k",
+    "model": "iPhone 13",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 390000.0,
+    "final_price": 400000.0,
+    "note": ""
+  },
+  {
+    "line": "13 512gb 410k",
+    "model": "iPhone 13",
+    "storage": "512GB",
+    "variant": "",
+    "base_price": 410000.0,
+    "final_price": 420000.0,
+    "note": ""
+  },
+  {
+    "line": "13pro 128gb 490k",
+    "model": "iPhone 13 Pro",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 490000.0,
+    "final_price": 500000.0,
+    "note": ""
+  },
+  {
+    "line": "13pro 256gb 525k",
+    "model": "iPhone 13 Pro",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 525000.0,
+    "final_price": 535000.0,
+    "note": ""
+  },
+  {
+    "line": "13promax 128gb 560k",
+    "model": "iPhone 13 Pro Max",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 560000.0,
+    "final_price": 570000.0,
+    "note": ""
+  },
+  {
+    "line": "13promax 256gb 645k",
+    "model": "iPhone 13 Pro Max",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 645000.0,
+    "final_price": 655000.0,
+    "note": ""
+  },
+  {
+    "line": "14 128gb 435k",
+    "model": "iPhone 14",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 435000.0,
+    "final_price": 445000.0,
+    "note": ""
+  },
+  {
+    "line": "14pro 128gb 655k",
+    "model": "iPhone 14 Pro",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 655000.0,
+    "final_price": 665000.0,
+    "note": ""
+  },
+  {
+    "line": "14pro 256gb 685k",
+    "model": "iPhone 14 Pro",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 685000.0,
+    "final_price": 695000.0,
+    "note": ""
+  },
+  {
+    "line": "14promax 128gb 775k",
+    "model": "iPhone 14 Pro Max",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 775000.0,
+    "final_price": 785000.0,
+    "note": ""
+  },
+  {
+    "line": "14promax 256gb 810k",
+    "model": "iPhone 14 Pro Max",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 810000.0,
+    "final_price": 820000.0,
+    "note": ""
+  },
+  {
+    "line": "14promax 512gb 850",
+    "model": "iPhone 14 Pro Max",
+    "storage": "512GB",
+    "variant": "",
+    "base_price": 850000,
+    "final_price": 860000,
+    "note": "OVERRIDE-APPLIED"
+  },
+  {
+    "line": "14promax 1tb 880k",
+    "model": "iPhone 14 Pro Max",
+    "storage": "1TB",
+    "variant": "",
+    "base_price": 880000.0,
+    "final_price": 890000.0,
+    "note": ""
+  },
+  {
+    "line": "15 128gb 610k",
+    "model": "iPhone 15",
+    "storage": "128GB",
+    "variant": "",
+    "base_price": 610000.0,
+    "final_price": 620000.0,
+    "note": ""
+  },
+  {
+    "line": "15 256gb 685k",
+    "model": "iPhone 15",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 685000.0,
+    "final_price": 695000.0,
+    "note": ""
+  },
+  {
+    "line": "15pro 128GB 810k esim/phys",
+    "model": "iPhone 15 Pro",
+    "storage": "128GB",
+    "variant": "esim/phys",
+    "base_price": 810000.0,
+    "final_price": 820000.0,
+    "note": ""
+  },
+  {
+    "line": "15pro 256GB 860k esim/phys",
+    "model": "iPhone 15 Pro",
+    "storage": "256GB",
+    "variant": "esim/phys",
+    "base_price": 860000.0,
+    "final_price": 870000.0,
+    "note": ""
+  },
+  {
+    "line": "15promax 256GB 960k esim/phys",
+    "model": "iPhone 15 Pro Max",
+    "storage": "256GB",
+    "variant": "esim/phys",
+    "base_price": 960000.0,
+    "final_price": 970000.0,
+    "note": ""
+  },
+  {
+    "line": "15promax 512gb esim/phys 1m",
+    "model": "iPhone 15 Pro Max",
+    "storage": "512GB",
+    "variant": "esim/phys",
+    "base_price": 1000000.0,
+    "final_price": 1010000.0,
+    "note": ""
+  },
+  {
+    "line": "16 128gb 855k esim/phys",
+    "model": "iPhone 16",
+    "storage": "128GB",
+    "variant": "esim/phys",
+    "base_price": 855000.0,
+    "final_price": 865000.0,
+    "note": ""
+  },
+  {
+    "line": "16 128gb 800k 2sim",
+    "model": "iPhone 16",
+    "storage": "128GB",
+    "variant": "2sim",
+    "base_price": 800000.0,
+    "final_price": 810000.0,
+    "note": ""
+  },
+  {
+    "line": "16 256gb 860k 2sim",
+    "model": "iPhone 16",
+    "storage": "256GB",
+    "variant": "2sim",
+    "base_price": 860000.0,
+    "final_price": 870000.0,
+    "note": ""
+  },
+  {
+    "line": "16plus 128gb 910k esim/phy",
+    "model": "iPhone 16 Plus",
+    "storage": "128GB",
+    "variant": "esim/phy",
+    "base_price": 910000.0,
+    "final_price": 920000.0,
+    "note": ""
+  },
+  {
+    "line": "16plus 256gb esim/phys 995k",
+    "model": "iPhone 16 Plus",
+    "storage": "256GB",
+    "variant": "esim/phys",
+    "base_price": 995000.0,
+    "final_price": 1005000.0,
+    "note": ""
+  },
+  {
+    "line": "16plus 128gb 860k 2sim",
+    "model": "iPhone 16 Plus",
+    "storage": "128GB",
+    "variant": "2sim",
+    "base_price": 860000.0,
+    "final_price": 870000.0,
+    "note": ""
+  },
+  {
+    "line": "16plus 256gb 2sim 885k",
+    "model": "iPhone 16 Plus",
+    "storage": "256GB",
+    "variant": "2sim",
+    "base_price": 885000.0,
+    "final_price": 895000.0,
+    "note": ""
+  },
+  {
+    "line": "16pro 128gb 1,10k esim/phys",
+    "model": "iPhone 16 Pro",
+    "storage": "128GB",
+    "variant": "esim/phys",
+    "base_price": 1100000,
+    "final_price": 1110000,
+    "note": "OVERRIDE-APPLIED"
+  },
+  {
+    "line": "16promax 256gb 1,220k esim/phys",
+    "model": "iPhone 16 Pro Max",
+    "storage": "256GB",
+    "variant": "esim/phys",
+    "base_price": 1220000,
+    "final_price": 1230000,
+    "note": "OVERRIDE-APPLIED"
+  },
+  {
+    "line": "17air 256gb 1.110m",
+    "model": "iPhone Air",
+    "storage": "256GB",
+    "variant": "",
+    "base_price": 1110000.0,
+    "final_price": 1120000.0,
+    "note": ""
+  },
+  {
+    "line": "17promax 256gb 1,650 esim/phys",
+    "model": "iPhone 17 Pro Max",
+    "storage": "256GB",
+    "variant": "esim/phys",
+    "base_price": 1650000,
+    "final_price": 1660000,
+    "note": "OVERRIDE-APPLIED"
+  }
+]
