@@ -5,6 +5,7 @@ const mongoose = require('mongoose');
 const Order = require('../models/Order');
 const Product = require('../models/Product');
 const { computeUnitPrice } = require('./orderController');
+const { PRIMARY_FRONTEND_URL } = require('../config/frontend');
 
 const PAYSTACK_BASE_URL = 'https://api.paystack.co';
 // Bumped from 20 to 45 minutes — a real buffer for slower payment methods
@@ -240,7 +241,7 @@ exports.initializePayment = async (req, res, next) => {
         amount: amountNgn * 100, // Paystack expects the amount in kobo
         currency: 'NGN',
         reference: order.paymentReference,
-        callback_url: `${process.env.FRONTEND_URL || 'http://localhost:3000'}/checkout/callback`,
+        callback_url: `${PRIMARY_FRONTEND_URL}/checkout/callback`,
         metadata: { orderId: order._id.toString() },
       },
       { headers: paystackHeaders() }

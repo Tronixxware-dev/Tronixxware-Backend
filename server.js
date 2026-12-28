@@ -2,6 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const connectDB = require('./config/db');
+const { corsOrigin } = require('./config/frontend');
 const productRoutes = require('./routes/productRoutes');
 const orderRoutes = require('./routes/orderRoutes');
 const adminAuthRoutes = require('./routes/adminAuthRoutes');
@@ -30,7 +31,7 @@ app.set('trust proxy', 1);
 
 connectDB();
 
-app.use(cors({ origin: process.env.FRONTEND_URL || 'http://localhost:3000' }));
+app.use(cors({ origin: corsOrigin }));
 
 // Captures the raw request body alongside Express's parsed JSON, so the
 // Paystack webhook handler can verify the x-paystack-signature header
