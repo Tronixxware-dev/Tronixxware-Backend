@@ -7,6 +7,18 @@ const Product = require('../models/Product');
 const { computeUnitPrice } = require('./orderController');
 const { PRIMARY_FRONTEND_URL } = require('../config/frontend');
 
+// Payment methods shown on the Paystack checkout. "bank" is Paystack's
+// "Pay with Bank" — it is where OPay, PalmPay, Kuda, Moniepoint and the other
+// banks/fintechs appear (OPay must also be ticked under Settings > Preferences
+// > Bank in the Paystack dashboard). "bank_transfer" (Pay with Transfer) is
+// left out by default because it keeps failing on this account; add it back
+// without a code change by setting PAYSTACK_CHANNELS on Render, e.g.
+//   PAYSTACK_CHANNELS=card,bank,bank_transfer,ussd,qr
+const PAYSTACK_CHANNELS = (process.env.PAYSTACK_CHANNELS || 'card,bank,ussd,qr,mobile_money')
+  .split(',')
+  .map((c) => c.trim())
+  .filter(Boolean);
+
 const PAYSTACK_BASE_URL = 'https://api.paystack.co';
 // Bumped from 20 to 45 minutes — a real buffer for slower payment methods
 // (bank transfer especially), on top of the confirmPayment fix below which
@@ -240,6 +252,7 @@ exports.initializePayment = async (req, res, next) => {
         email: customer.email,
         amount: amountNgn * 100, // Paystack expects the amount in kobo
         currency: 'NGN',
+        channels: PAYSTACK_CHANNELS,
         reference: order.paymentReference,
         callback_url: `${PRIMARY_FRONTEND_URL}/checkout/callback`,
         metadata: { orderId: order._id.toString() },
